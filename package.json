@@ -23,5 +23,8 @@
   },
   "resolutions": {
     "next/postcss": "8.5.35"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
